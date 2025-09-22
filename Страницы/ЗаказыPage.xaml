@@ -9,9 +9,13 @@
       Title="ЗаказыPage">
 
     <Grid Background="#FF394145">
-        <DataGrid Name="DGridClients">
+        <DataGrid Name="DGridClients" AutoGenerateColumns="False">
             <DataGrid.Columns>
                 <DataGridTextColumn Header="ID" Width="100*" Binding="{Binding id}"/>
+                <DataGridTextColumn Header="Стоимость" Width="100*" Binding="{Binding цены}"/>
+                <DataGridTextColumn Header="Гарантия" Width="100*" Binding="{Binding гарантия}"/>
+                <DataGridTextColumn Header="Возврат" Width="100*" Binding="{Binding возврат_заказа}"/>
+                <DataGridTextColumn Header="Имя Клиента" Width="100*" Binding="{Binding Клиенты.иям}"/>
             </DataGrid.Columns>
         </DataGrid>
     </Grid>

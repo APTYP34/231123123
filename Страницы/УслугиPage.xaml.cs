@@ -12,6 +12,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using WpfApp1._0000;
 
 namespace WpfApp1.Страницы
 {
@@ -23,6 +24,12 @@ namespace WpfApp1.Страницы
         public УслугиPage()
         {
             InitializeComponent();
+            DGridClients.ItemsSource = TimurEntities.GetContext().Услуги.ToList();
+        }
+
+        private void Zakaz_Click(object sender, RoutedEventArgs e)
+        {
+
         }
     }
 }

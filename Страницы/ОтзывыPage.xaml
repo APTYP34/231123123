@@ -8,7 +8,14 @@
       d:DesignHeight="450" d:DesignWidth="800"
       Title="ОтзывыPage">
 
-    <Grid>
-        
+    <Grid Background="#FF394145">
+        <DataGrid Name="DGridClients" AutoGenerateColumns="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Width="100*" Binding="{Binding id}"/>
+                <DataGridTextColumn Header="Качество" Width="100*" Binding="{Binding качество}"/>
+                <DataGridTextColumn Header="Отзыв" Width="100*" Binding="{Binding неисправность}"/>
+                <DataGridTextColumn Header="Дата" Width="100*" Binding="{Binding дата}"/>
+            </DataGrid.Columns>
+        </DataGrid>
     </Grid>
 </Page>

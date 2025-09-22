@@ -8,5 +8,6 @@ namespace WpfApp1._0000
 {
     class AppConn
     {
+        public static TimurEntities modeldb;
     }
 }

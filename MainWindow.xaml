@@ -6,7 +6,7 @@
         xmlns:local="clr-namespace:WpfApp1"
         mc:Ignorable="d"
         Title="СервисБИТ - софт 0.0.1" 
-        Height="723" Width="800"
+        Height="668.25" Width="800"
         WindowStartupLocation="CenterScreen">
     <Grid>
         <Grid HorizontalAlignment="Left" Height="55" VerticalAlignment="Top" Width="772" Background="#FF394145" Margin="10,10,0,0">
@@ -14,7 +14,7 @@
         </Grid>
         <Grid HorizontalAlignment="Left" Height="552" VerticalAlignment="Top" Width="244" Background="#FF394145" Margin="10,10,0,0">
             <Button Name="Clients" Content="Клиенты" HorizontalAlignment="Left" Margin="10,231,0,0" VerticalAlignment="Top" Width="224" Height="45" Foreground="White" Background="#FFF99A15" FontSize="22" FontWeight="Bold" Click="Clients_Click"/>
-            <Button Name="Yslygi" Content="Услуги" HorizontalAlignment="Left" Margin="10,281,0,0" VerticalAlignment="Top" Width="224" Height="45" Foreground="White" Background="#FFF99A15" FontSize="22" FontWeight="Bold" Click="Yslygi_Click"/>
+            <Button Name="Yslygi" Content="Услуги" HorizontalAlignment="Left" Margin="10,281,0,0" VerticalAlignment="Top" Width="224" Height="45" Foreground="White" Background="#FF975D0D" FontSize="22" FontWeight="Bold" Click="Yslygi_Click"/>
             <Button Name="Servis" Content="Сервисбит" HorizontalAlignment="Left" Margin="10,331,0,0" VerticalAlignment="Top" Width="224" Height="45" Foreground="White" Background="#FFF99A15" FontSize="22" FontWeight="Bold" Click="Servis_Click"/>
             <Button Name="Otziv" Content="Отзывы" HorizontalAlignment="Left" Margin="10,381,0,0" VerticalAlignment="Top" Width="224" Height="45" Foreground="White" Background="#FFF99A15" FontSize="22" FontWeight="Bold" Click="Otziv_Click"/>
             <Button Name="Zakaz" Content="Заказы" HorizontalAlignment="Left" Margin="10,431,0,0" VerticalAlignment="Top" Width="224" Height="45" Foreground="White" Background="#FFF99A15" FontSize="22" FontWeight="Bold" Click="Zakaz_Click"/>
@@ -26,15 +26,9 @@
             <Label Content="Таблица данных:" HorizontalAlignment="Center" VerticalAlignment="Center" Height="38" Width="217" FontSize="24" FontFamily="Candara" Foreground="#FF766103" Margin="160,10,146,0" FontWeight="Bold"/>
         </Grid>
         <Grid HorizontalAlignment="Left" Height="52" Margin="10,567,0,0" VerticalAlignment="Top" Width="772" Background="#FF394145">
-            <TextBox HorizontalAlignment="Left" Height="32" Margin="10,10,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="594" FontSize="20"/>
-            <Button Name="Poisk" Content="Поиск" HorizontalAlignment="Left" Margin="609,10,0,0" VerticalAlignment="Top" Width="153" Height="32" Foreground="White" Background="#FF1549F9" FontSize="22" FontWeight="Bold" Click="Poisk_Click"/>
+            <Button x:Name="Refresh" Content="Обновить таблицу данных" HorizontalAlignment="Left" Margin="10,10,0,0" VerticalAlignment="Top" Width="752" Height="32" Foreground="White" Background="#FF15B0F9" FontSize="22" FontWeight="Bold" Click="Refresh_Click"/>
         </Grid>
-        <Label Content="Разработано студентом группы П-41 Умаровым Т.С." HorizontalAlignment="Left" Margin="259,669,0,0" VerticalAlignment="Top" Foreground="#FF9C9C9C" FontWeight="Bold" Height="28"/>
-        <Grid HorizontalAlignment="Left" Height="52" Margin="10,624,0,0" VerticalAlignment="Top" Width="772" Background="#FF394145">
-            <Button Name="Add" Content="Добавить" HorizontalAlignment="Left" Margin="161,10,0,0" VerticalAlignment="Top" Width="153" Height="32" Foreground="White" Background="#FF15F953" FontSize="22" FontWeight="Bold" Click="Add_Click"/>
-            <Button Name="Del" Content="Удалить" HorizontalAlignment="Left" Margin="319,10,0,0" VerticalAlignment="Top" Width="153" Height="32" Foreground="White" Background="#FFF91515" FontSize="22" FontWeight="Bold" Click="Del_Click"/>
-            <Button Name="Refresh" Content="Обновить" HorizontalAlignment="Left" Margin="477,10,0,0" VerticalAlignment="Top" Width="153" Height="32" Foreground="White" Background="#FF15B0F9" FontSize="22" FontWeight="Bold" Click="Refresh_Click"/>
-        </Grid>
+        <Label Content="Разработано студентом группы П-41 Умаровым Т.С." HorizontalAlignment="Left" Margin="259,611,0,-6" Foreground="#FF9C9C9C" FontWeight="Bold" Height="28" VerticalAlignment="Top"/>
 
     </Grid>
 </Window>
