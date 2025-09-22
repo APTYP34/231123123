@@ -12,6 +12,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using WpfApp1._0000;
 
 namespace WpfApp1.Страницы
 {
@@ -23,6 +24,28 @@ namespace WpfApp1.Страницы
         public СотрудникиPage()
         {
             InitializeComponent();
+            DGridClients.ItemsSource = TimurEntities.GetContext().Сотрудники.ToList();
+        }
+
+        private void Zakaz_Click(object sender, RoutedEventArgs e)
+        {
+            var hotelsForRemoving = DGridClients.SelectedItems.Cast<Сотрудники>().ToList();
+            if (MessageBox.Show($"Вы точно хотите удалить следующие {hotelsForRemoving.Count()} элементов?", "Внимание!",
+            MessageBoxButton.YesNo, MessageBoxImage.Question) == MessageBoxResult.Yes)
+            {
+                try
+                {
+                    TimurEntities.GetContext().Сотрудники.RemoveRange(hotelsForRemoving);
+                    TimurEntities.GetContext().SaveChanges();
+                    MessageBox.Show("Запись удалена!");
+
+                    DGridClients.ItemsSource = TimurEntities.GetContext().Сотрудники.ToList();
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show(ex.Message.ToString());
+                }
+            }
         }
     }
 }

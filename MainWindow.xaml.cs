@@ -12,6 +12,8 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using WpfApp1._0000;
+using WpfApp1.Страницы;
 
 namespace WpfApp1
 {
@@ -20,39 +22,43 @@ namespace WpfApp1
     /// </summary>
     public partial class MainWindow : Window
     {
+
+        public static event Action<string> SearchRequested;
         public MainWindow()
         {
             InitializeComponent();
+
+            AppFrame.MainFrame = MainFrame;
         }
 
         private void Clients_Click(object sender, RoutedEventArgs e)
         {
-
+            MainFrame.Navigate(new КлиентыPage());
         }
 
         private void Yslygi_Click(object sender, RoutedEventArgs e)
         {
-
+            MessageBox.Show("Данный раздел находится в доработке, просим прощения");
         }
 
         private void Servis_Click(object sender, RoutedEventArgs e)
         {
-
+            MainFrame.Navigate(new СервисPage());
         }
 
         private void Otziv_Click(object sender, RoutedEventArgs e)
         {
-
+            MainFrame.Navigate(new ОтзывыPage());
         }
 
         private void Zakaz_Click(object sender, RoutedEventArgs e)
         {
-
+            MainFrame.Navigate(new ЗаказыPage());
         }
 
         private void Sotryd_Click(object sender, RoutedEventArgs e)
         {
-
+            MainFrame.Navigate(new СотрудникиPage());
         }
 
         private void Add_Click(object sender, RoutedEventArgs e)
@@ -67,12 +73,9 @@ namespace WpfApp1
 
         private void Refresh_Click(object sender, RoutedEventArgs e)
         {
-
-        }
-
-        private void Poisk_Click(object sender, RoutedEventArgs e)
-        {
-
+            MainWindow mnw = new MainWindow();
+            mnw.Show();
+            this.Close();
         }
     }
 }

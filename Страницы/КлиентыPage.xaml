@@ -4,11 +4,20 @@
       xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
       xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
       xmlns:local="clr-namespace:WpfApp1.Страницы"
-      mc:Ignorable="d" 
-      d:DesignHeight="450" d:DesignWidth="800"
-      Title="КлиентыPage">
+      mc:Ignorable="d" d:DesignWidth="800"
+      Title="КлиентыPage" Height="418.125">
 
-    <Grid>
-        
+    <Grid Background="#FF394145">
+        <DataGrid Name="DGridClients" AutoGenerateColumns="False" Height="352" VerticalAlignment="Top">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Width="100*" Binding="{Binding id}"/>
+                <DataGridTextColumn Header="Фамилие" Width="100*" Binding="{Binding фамилие}"/>
+                <DataGridTextColumn Header="Имя" Width="100*" Binding="{Binding иям}"/>
+                <DataGridTextColumn Header="Отчество" Width="100*" Binding="{Binding отчество}"/>
+                <DataGridTextColumn Header="Адрес" Width="100*" Binding="{Binding адрес}"/>
+                <DataGridTextColumn Header="Телефон" Width="100*" Binding="{Binding номер}"/>
+            </DataGrid.Columns>
+        </DataGrid>
+        <Button x:Name="Zakaz" Content="Удалить запись" Margin="10,363,10,0" Foreground="White" Background="#FFF91515" FontSize="22" FontWeight="Bold" Click="Zakaz_Click" Height="37" VerticalAlignment="Top"/>
     </Grid>
 </Page>

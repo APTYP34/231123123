@@ -8,7 +8,18 @@
       d:DesignHeight="450" d:DesignWidth="800"
       Title="СотрудникиPage">
 
-    <Grid>
-        
+    <Grid Background="#FF394145">
+        <DataGrid Name="DGridClients" Margin="0,0,0,58" AutoGenerateColumns="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Width="100*" Binding="{Binding id}"/>
+                <DataGridTextColumn Header="Фамилие" Width="100*" Binding="{Binding фамилие}"/>
+                <DataGridTextColumn Header="Имя" Width="100*" Binding="{Binding имя}"/>
+                <DataGridTextColumn Header="Отчество" Width="100*" Binding="{Binding отчество}"/>
+                <DataGridTextColumn Header="Номер" Width="100*" Binding="{Binding номер}"/>
+                <DataGridTextColumn Header="Адрес" Width="100*" Binding="{Binding адрес}"/>
+                <DataGridTextColumn Header="Должность" Width="100*" Binding="{Binding должность}"/>
+            </DataGrid.Columns>
+        </DataGrid>
+        <Button x:Name="Zakaz" Content="Удалить запись" Margin="10,397,10,10" Foreground="White" Background="#FFF91515" FontSize="22" FontWeight="Bold" Click="Zakaz_Click"/>
     </Grid>
 </Page>

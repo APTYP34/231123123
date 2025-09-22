@@ -8,7 +8,15 @@
       d:DesignHeight="450" d:DesignWidth="800"
       Title="УслугиPage">
 
-    <Grid>
-        
+    <Grid Background="#FF394145">
+        <DataGrid Name="DGridClients" AutoGenerateColumns="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Width="100*" Binding="{Binding id}"/>
+                <DataGridTextColumn Header="Стоимость" Width="100*" Binding="{Binding цена}"/>
+                <DataGridTextColumn Header="Гарантия" Width="100*" Binding="{Binding гарантия}"/>
+                <DataGridTextColumn Header="Возврат" Width="100*" Binding="{Binding id}"/>
+                <DataGridTextColumn Header="Номер Клиента" Width="100*" Binding="{Binding id}"/>
+            </DataGrid.Columns>
+        </DataGrid>
     </Grid>
 </Page>
